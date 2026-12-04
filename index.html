@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caparol AmphiSilan, tynk silikonowy | Kolor System (koncept karty produktu)</title>
+<meta name="description" content="Koncept nowej karty produktu Caparol AmphiSilan dla Kolor System Białystok: konfigurator, kalkulator, dowóz na budowę.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+@font-face{font-family:"MD Nichrome";src:url(assets/nichrome-black.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"MD Nichrome";src:url(assets/nichrome-ultra.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--lime:#8CFF50;--cyan:#00BEFF;--yellow:#FFEB50;--ink:#040A17;--bg:#F7F7F7;--line:#E1E1E1;--muted:#3a404c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#fff;color:var(--ink);font-family:Poppins,sans-serif;font-weight:500}
+a{color:var(--ink)}a:hover{color:#0090C4}
+img{max-width:100%}
+.d{font-family:"MD Nichrome",Impact,sans-serif;text-transform:uppercase;font-weight:900;line-height:.9;letter-spacing:.01em}
+.wrap{max-width:1280px;margin:0 auto;padding-left:32px;padding-right:32px}
+.pc{background:var(--cyan) url(assets/wzor-cyan.svg) center/1280px auto repeat}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+button{font-family:inherit;cursor:pointer;color:var(--ink)}
+.btn{transition:transform .12s,box-shadow .12s}.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 6px 0 var(--ink)!important}
+.card{transition:transform .15s,box-shadow .15s}.card:hover{transform:translate(-3px,-3px);box-shadow:8px 6px 0 var(--ink)}
+.lnk{text-decoration:none;font-weight:600;font-size:14px;padding:6px 2px;border-bottom:3px solid transparent;white-space:nowrap}.lnk:hover{border-color:var(--lime);color:var(--ink)}
+input:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.lbl{font-size:14px;font-weight:700;margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em;padding:0}
+fieldset{border:0;margin:0;padding:0}
+.opt{border:3px solid var(--ink);border-radius:3px;background:#fff}
+.opt[aria-pressed="true"]{background:var(--lime);box-shadow:4px 3px 0 var(--ink)}
+.sw{width:44px;height:44px;border:3px solid var(--ink);border-radius:50%}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink)}
+.th{height:84px;border:3px solid var(--ink);border-radius:3px;padding:0;overflow:hidden;position:relative}
+.th[aria-pressed="true"]{outline:3px solid var(--lime);outline-offset:2px}
+.th span{position:absolute;left:6px;bottom:6px;background:#fff;border:2px solid var(--ink);font-size:11px;font-weight:700;padding:1px 6px}
+.tex-k{background-image:radial-gradient(circle at 30% 30%,rgba(4,10,23,.22) 1px,transparent 2.2px),radial-gradient(circle at 70% 70%,rgba(255,255,255,.35) 1px,transparent 2px);background-size:7px 7px,9px 9px}
+.tex-r{background-image:repeating-linear-gradient(118deg,transparent 0 10px,rgba(4,10,23,.16) 10px 12px,transparent 12px 23px),radial-gradient(circle at 40% 40%,rgba(4,10,23,.15) 1px,transparent 2px);background-size:auto,6px 6px}
+.chip{background:var(--cyan);border-radius:99px;padding:6px 14px;font-weight:700;font-size:13px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 8px}
+details{border-bottom:3px solid var(--ink)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:17px;font-weight:700;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:0 0 32px;height:32px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:22px}
+details[open] summary .pm{background:var(--lime)}
+details[open] summary .pm::before{content:"−"}summary .pm::before{content:"+"}
+details p{margin:0;padding:0 48px 20px 0;font-size:15px;line-height:1.65}
+
+/* ===== Warstwa opisów dla właściciela ===== */
+.note{display:flex;gap:14px;align-items:flex-start;background:#fff;border:3px dashed var(--ink);border-radius:6px;padding:14px 16px;margin:0 0 18px;font-size:14px;line-height:1.55;position:relative}
+.note .n{flex:0 0 34px;height:34px;border-radius:50%;background:var(--ink);color:var(--lime);display:flex;align-items:center;justify-content:center;font-family:"MD Nichrome",Impact,sans-serif;font-weight:900;font-size:20px}
+.note b.t{display:block;font-size:15px;margin-bottom:2px}
+.note p{margin:4px 0 0}
+.note .k{font-weight:700}
+.on-dark .note{background:#0d1426;color:#fff;border-color:var(--lime)}
+.on-dark .note .n{background:var(--lime);color:var(--ink)}
+body.no-notes .note,body.no-notes .intro{display:none}
+.toggle{position:fixed;right:20px;bottom:20px;z-index:50;border:4px solid var(--ink);border-radius:3px;background:var(--lime);padding:12px 18px;font-weight:700;font-size:15px;box-shadow:5px 4px 0 var(--ink)}
+.intro{background:var(--ink);color:#fff}
+.intro h2{color:var(--lime)}
+.intro li{margin:6px 0}
+@media (max-width:760px){.wrap{padding-left:18px;padding-right:18px}.hide-m{display:none!important}.h1{font-size:56px!important}.stick{position:static!important}.gal{height:380px!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Caparol AmphiSilan Fassadenputz, tynk silikonowy 25 kg","brand":{"@type":"Brand","name":"Caparol"},"sku":"068706","image":"assets/amphisilan.png","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"142"},"offers":{"@type":"Offer","priceCurrency":"PLN","price":"329.00","availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"Kolor System"}}}
+</script>
+</head>
+<body>
+
+<!-- ===== WSTĘP DLA WŁAŚCICIELA ===== -->
+<section class="intro on-dark">
+  <div class="wrap" style="padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:24px 48px">
+    <div style="flex:1 1 420px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:.08em;opacity:.7">KONCEPT DLA KOLOR SYSTEM · GRUDZIEŃ 2026</div>
+      <h2 class="d" style="margin:10px 0 12px;font-size:56px">Nowa karta produktu AmphiSilan</h2>
+      <p style="margin:0;font-size:16px;line-height:1.6;max-width:560px">Tak mogłaby wyglądać karta produktu w Waszym sklepie. Wszystko działa: można wybrać fakturę, ziarno i kolor, policzyć wiadra i dodać produkt do zapytania. Ponumerowane ramki z przerywaną linią wyjaśniają, co zmieniliśmy i po co. Przycisk w prawym dolnym rogu je ukrywa, wtedy widać stronę tak, jak zobaczy ją klient.</p>
+    </div>
+    <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:14px;font-size:14px;line-height:1.55">
+      <div style="border:2px solid var(--lime);border-radius:6px;padding:14px 16px"><b style="color:var(--lime)">Cel strony</b><br>Klient ma w jednym miejscu dobrać wariant, policzyć ilość i zamówić z dowozem, bez dzwonienia z pytaniem „ile tego wziąć?”. Telefon zostaje, ale jako wybór, a nie jedyna droga.</div>
+      <div style="border:2px solid var(--yellow);border-radius:6px;padding:14px 16px"><b style="color:var(--yellow)">Co jest poglądowe</b><br>Ceny, opinie i ocena 4,9, doradca Marek, rabat 8% na komplet, barwienie gratis od 4 wiader, czasy dowozu i odbioru oraz nazwy kolorów. Dane techniczne pochodzą z obecnej karty produktu i karty Caparol.</div>
+    </div>
+  </div>
+</section>
+
+<!-- TOP BAR -->
+<div style="background:var(--ink);color:#fff;font-size:13px;border-top:1px solid #1d2435">
+  <div class="wrap" style="padding-top:9px;padding-bottom:9px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between">
+    <div style="display:flex;flex-wrap:wrap;gap:6px 20px">
+      <span>Oferta <a href="tel:513156094" style="color:var(--lime);font-weight:700;text-decoration:none">513 156 094</a></span>
+      <span>Pogotowie budowlane <a href="tel:857404870" style="color:var(--cyan);font-weight:700;text-decoration:none">085 740 48 70</a></span>
+    </div>
+    <span style="opacity:.8">Pn–Pt 7–16, Sob 8–13 · Białystok i Choroszcz, wysyłka w całej Polsce</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header style="background:#fff;border-bottom:4px solid var(--ink)">
+  <div class="wrap" style="padding-top:12px;padding-bottom:12px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center">
+    <a href="#" aria-label="Kolor System, strona główna"><img src="assets/logo.png" alt="Kolor System, 20 lat" style="height:56px;display:block"></a>
+    <nav aria-label="Menu główne" class="hide-m" style="display:flex;gap:22px">
+      <a href="#" class="d" style="text-decoration:none;font-size:21px;border-bottom:4px solid var(--lime)">Oferta</a>
+      <a href="#" class="d" style="text-decoration:none;font-size:21px">Strefa wykonawcy</a>
+      <a href="#" class="d" style="text-decoration:none;font-size:21px">Porady</a>
+      <a href="#" class="d" style="text-decoration:none;font-size:21px">Kalkulator</a>
+      <a href="#" class="d" style="text-decoration:none;font-size:21px">Kontakt</a>
+    </nav>
+    <form role="search" onsubmit="return false" style="flex:1 1 220px;display:flex;border:3px solid var(--ink);border-radius:3px;min-width:0">
+      <label for="q" class="sr">Szukaj w sklepie</label>
+      <input id="q" type="search" placeholder="Czego szukasz?" style="flex:1;min-width:0;border:0;padding:10px 14px;font:500 15px Poppins,sans-serif;background:transparent">
+      <button type="submit" aria-label="Szukaj" style="border:0;background:var(--lime);padding:0 14px;display:flex;align-items:center;border-left:3px solid var(--ink)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#040A17" stroke-width="2.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5"/></svg></button>
+    </form>
+    <a href="#" style="text-decoration:none;display:flex;gap:8px;align-items:center;font-weight:700;font-size:14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#040A17" stroke-width="2.2" aria-hidden="true"><path d="M3 4h3l2.4 11h10.2L21 7H7"/><circle cx="10" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>Zapytanie <span id="cart" style="background:var(--lime);border:2px solid var(--ink);border-radius:99px;padding:0 8px">0</span></a>
+  </div>
+</header>
+
+<div class="wrap" style="padding-top:18px">
+  <aside class="note"><span class="n">1</span><div><b class="t">Nagłówek: mniej opcji, telefon na wierzchu</b><p><span class="k">Co:</span> menu skrócone do pięciu najważniejszych pozycji, wyszukiwarka na środku i licznik zapytania zamiast koszyka. Numery telefonów i godziny zostają w czarnym pasku na samej górze.</p><p><span class="k">Po co:</span> w budowlance dużo osób nadal chce zadzwonić, więc numer musi być widoczny od razu. Krótkie menu nie odciąga uwagi od produktu.</p></div></aside>
+</div>
+
+<!-- STICKY SUBNAV -->
+<div class="stick" style="position:sticky;top:0;z-index:20;background:#fff;border-bottom:2px solid var(--line)">
+  <div class="wrap" style="padding-top:8px;padding-bottom:8px;display:flex;gap:20px;align-items:center;justify-content:space-between">
+    <nav aria-label="Sekcje produktu" style="display:flex;gap:22px;overflow-x:auto;min-width:0">
+      <a href="#opis" class="lnk">Opis</a><a href="#dane" class="lnk">Dane techniczne</a><a href="#nakladanie" class="lnk">Nakładanie</a><a href="#opinie" class="lnk">Opinie (142)</a><a href="#faq" class="lnk">FAQ</a>
+    </nav>
+    <div style="display:flex;gap:14px;align-items:center;flex:0 0 auto">
+      <span class="hide-m" style="font-size:14px"><b data-v="code">K15</b> · <span data-v="color">Biały</span> · <b data-v="price">329,00 zł</b></span>
+      <button type="button" data-add class="btn d" style="border:3px solid var(--ink);border-radius:3px;background:var(--lime);padding:8px 16px;font-size:20px;box-shadow:4px 3px 0 var(--ink)">Zamów</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap" style="padding-top:18px">
+  <aside class="note"><span class="n">2</span><div><b class="t">Pasek przyklejony u góry zamiast zakładek</b><p><span class="k">Co:</span> przy przewijaniu na górze cały czas widać skróty do sekcji, wybrany wariant, cenę i przycisk „Zamów”. Dawne zakładki zniknęły, a cała treść jest otwarta.</p><p><span class="k">Po co:</span> karta jest długa, więc klient w każdej chwili może przeskoczyć do opinii albo danych i zamówić bez przewijania z powrotem. Treść schowana w zakładkach gorzej się czyta i słabiej działa w Google.</p></div></aside>
+
+  <nav aria-label="Okruszki" style="font-size:13px;display:flex;flex-wrap:wrap;gap:8px;opacity:.75">
+    <a href="#">Strona główna</a><span>/</span><a href="#">Tynki</a><span>/</span><a href="#">Tynki silikonowe</a><span>/</span><span>AmphiSilan</span>
+  </nav>
+
+  <!-- HERO -->
+  <section style="display:flex;flex-wrap:wrap;gap:48px;margin-top:18px;align-items:flex-start">
+    <div class="stick" style="flex:1 1 520px;min-width:0;position:sticky;top:72px;display:flex;flex-direction:column;gap:14px">
+      <aside class="note"><span class="n">3</span><div><b class="t">Galeria pokazuje efekt na ścianie, nie tylko wiadro</b><p><span class="k">Co:</span> poza zdjęciem opakowania jest podgląd faktury (baranek albo kornik) w kolorze wybranym przez klienta. Przy przewijaniu galeria zostaje na ekranie.</p><p><span class="k">Po co:</span> klient kupuje wygląd domu, a nie wiadro. Kiedy widzi swój kolor i fakturę, łatwiej mu się zdecydować i rzadziej dzwoni z pytaniem, jak to będzie wyglądać. Docelowo warto tu wstawić prawdziwe zdjęcia elewacji z realizacji.</p></div></aside>
+      <div class="pc gal" style="position:relative;height:580px;border:4px solid var(--ink);border-radius:3px;box-shadow:8px 6.4px 0 var(--ink);overflow:hidden;display:flex;align-items:center;justify-content:center">
+        <img id="galImg" src="assets/amphisilan.png" alt="Wiadro Caparol AmphiSilan, 25 kg" style="max-width:80%;max-height:440px;filter:drop-shadow(12px 12px 0 rgba(4,10,23,.22))">
+        <div id="galTex" hidden style="position:absolute;inset:0"></div>
+        <div class="d" style="position:absolute;top:22px;left:22px;background:#fff;border:3px solid var(--ink);padding:7px 12px;font-size:22px;transform:rotate(-3deg);box-shadow:4px 3px 0 var(--ink)">Deszcz go domywa</div>
+        <div id="caption" style="position:absolute;left:18px;bottom:18px;background:#fff;border:3px solid var(--ink);border-radius:3px;padding:8px 12px;font-size:13px;font-weight:600">Wiadro 25 kg · K15 · Biały</div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
+        <button type="button" class="th" data-view="img" aria-pressed="true" style="background:var(--cyan)"><img src="assets/amphisilan.png" alt="" style="height:58px;display:block;margin:4px auto 0"><span>Wiadro 25 kg</span></button>
+        <button type="button" class="th tex-k" data-view="K" aria-pressed="false"><span>Baranek</span></button>
+        <button type="button" class="th tex-r" data-view="R" aria-pressed="false"><span>Kornik</span></button>
+      </div>
+    </div>
+
+    <!-- BUY BOX -->
+    <div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:26px">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <aside class="note"><span class="n">4</span><div><b class="t">Cena od razu przy nazwie</b><p><span class="k">Co:</span> dziś w tym miejscu jest tylko przycisk „Zadzwoń”. Teraz pod nazwą jest cena za wiadro, cena za kilogram i ocena z opinii.</p><p><span class="k">Po co:</span> bez ceny klient idzie ją sprawdzić do konkurencji albo na Allegro i już nie wraca. Cena za kilogram ułatwia porównanie z innymi tynkami. Żółta metka to Wasz znak „ceny”, więc trzymamy się key visualu.</p></div></aside>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:14px">
+          <span class="d" style="background:var(--ink);color:#fff;padding:4px 9px;font-size:18px">Caparol</span>
+          <a href="#opinie" style="display:flex;gap:6px;align-items:center;text-decoration:none;font-weight:600"><span aria-hidden="true" style="letter-spacing:1px">★★★★★</span>4,9 · 142 opinie</a>
+        </div>
+        <h1 class="d h1" style="margin:0;font-size:84px">AmphiSilan</h1>
+        <p style="margin:0;font-size:18px;line-height:1.5">Silikonowy tynk na elewację, który deszcz sam domywa. Dzięki temu glony i szare zacieki mają dużo trudniej.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:4px">
+          <div style="position:relative;display:inline-flex;align-items:baseline;gap:8px;background:var(--yellow);border:4px solid var(--ink);border-radius:999px;padding:6px 22px 6px 44px">
+            <span style="position:absolute;left:15px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--ink)"></span>
+            <span class="d" style="font-size:44px" data-v="price">329,00 zł</span><span style="font-size:14px;font-weight:600">/ 25 kg</span>
+          </div>
+          <span style="font-size:14px;line-height:1.4"><span data-v="perkg">13,16</span> zł/kg brutto<br>wiadro, gotowy do użycia</span>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:20px;border-top:3px solid var(--ink);padding-top:22px">
+        <aside class="note"><span class="n">5</span><div><b class="t">Konfigurator zamiast tabeli wariantów</b><p><span class="k">Co:</span> obecna strona ma tabelę z pięcioma symbolami (R20, R30, K15, K20, K30). Teraz klient wybiera po kolei fakturę, ziarno i kolor, a pod spodem widzi krótką podpowiedź, kiedy dany wariant ma sens.</p><p><span class="k">Po co:</span> klient nie wie, co znaczy „K15”, ale wie, czy chce baranka, czy kornika. Pytamy jego językiem, a symbol pokazujemy jako potwierdzenie.</p></div></aside>
+        <fieldset>
+          <legend class="lbl">Faktura</legend>
+          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+            <button type="button" class="opt" data-tex="K" aria-pressed="true" style="text-align:left;display:flex;gap:12px;align-items:center;padding:8px"><span class="tex-k" style="width:46px;height:46px;flex:0 0 46px;border:2px solid var(--ink);border-radius:2px;background-color:#F6F5F0"></span><span><span class="d" style="display:block;font-size:24px">Baranek</span><span style="font-size:12px">równe, drobne ziarno</span></span></button>
+            <button type="button" class="opt" data-tex="R" aria-pressed="false" style="text-align:left;display:flex;gap:12px;align-items:center;padding:8px"><span class="tex-r" style="width:46px;height:46px;flex:0 0 46px;border:2px solid var(--ink);border-radius:2px;background-color:#F6F5F0"></span><span><span class="d" style="display:block;font-size:24px">Kornik</span><span style="font-size:12px">bruzdy jak po korniku</span></span></button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="lbl">Ziarno</legend>
+          <div id="grains" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+          <p style="margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--muted)"><b style="color:var(--ink)" data-v="code">K15</b> · <span id="use"></span></p>
+        </fieldset>
+        <fieldset>
+          <legend class="lbl">Kolor: <span style="text-transform:none;letter-spacing:0;font-weight:600" data-v="color">Biały</span></legend>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+            <span id="colors" style="display:flex;flex-wrap:wrap;gap:10px"></span>
+            <a href="#" style="font-size:14px;font-weight:600">Inny kolor z wzornika Caparol</a>
+          </div>
+          <p style="margin:10px 0 0;font-size:14px;color:var(--muted)">Zabarwimy go u nas w mieszalni, od 4 wiader za darmo.</p>
+          <div id="dark" role="note" hidden style="margin-top:10px;background:var(--ink);color:#fff;border-radius:3px;padding:12px 14px;font-size:14px;line-height:1.5"><b style="color:var(--yellow)">Ten odcień jest za ciemny na docieplenie</b> (HBW <span id="hbw"></span>, a Caparol zaleca min. 20). Ściana mocno by się nagrzewała. Na ciemną elewację dobierzemy Ci system Capatect CARBON albo farbę CoolProtekt.</div>
+        </fieldset>
+        <aside class="note"><span class="n">6</span><div><b class="t">Ostrzeżenie przy zbyt ciemnym kolorze</b><p><span class="k">Co:</span> wybierz „Antracyt”, a pojawi się informacja, że ten odcień nie nadaje się na docieplenie, razem z gotowym rozwiązaniem. To zasada z karty technicznej Caparol (współczynnik HBW poniżej 20).</p><p><span class="k">Po co:</span> to wiedza, którą dziś ma tylko doradca w sklepie. Na stronie chroni klienta przed złym zakupem, a Was przed reklamacjami. Do tego pokazuje, że Kolor System zna się na rzeczy, czego Allegro nie powie.</p></div></aside>
+        <div style="background:var(--bg);border-radius:3px;padding:16px;display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center">
+          <label for="area" style="font-size:14px;font-weight:700">Ile m² ma elewacja?</label>
+          <input id="area" type="number" min="0" step="1" value="120" style="width:96px;border:3px solid var(--ink);border-radius:3px;padding:8px 10px;font:700 18px Poppins,sans-serif">
+          <span style="font-size:14px;flex:1 1 180px">Weź <b><span data-v="need">15</span> wiader</b> (<span data-v="kg">353</span> kg z 5% zapasu)</span>
+          <button type="button" id="applyNeed" style="border:0;background:none;padding:0;font-weight:700;text-decoration:underline;font-size:14px">Wstaw <span data-v="need">15</span> szt.</button>
+        </div>
+        <aside class="note"><span class="n">7</span><div><b class="t">Kalkulator wiader w karcie produktu</b><p><span class="k">Co:</span> klient wpisuje metry elewacji i od razu widzi, ile wiader wziąć dla wybranego wariantu (zużycie z karty Caparol plus 5% zapasu). Jednym kliknięciem wstawia tę liczbę do zamówienia.</p><p><span class="k">Po co:</span> „ile tego wziąć?” to najczęstsze pytanie przez telefon. Kalkulator odpowiada od ręki, a klient zamawia od razu całą ilość, a nie jedno wiadro na próbę. To bezpośrednio podnosi wartość zamówienia.</p></div></aside>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:stretch">
+          <div style="display:flex;border:3px solid var(--ink);border-radius:3px">
+            <button type="button" id="dec" aria-label="Mniej" style="width:48px;border:0;background:#fff;font-size:24px;font-weight:700">−</button>
+            <span aria-live="polite" class="d" data-v="qty" style="min-width:52px;display:flex;align-items:center;justify-content:center;font-size:28px">1</span>
+            <button type="button" id="inc" aria-label="Więcej" style="width:48px;border:0;background:#fff;font-size:24px;font-weight:700">+</button>
+          </div>
+          <button type="button" data-add class="btn d" style="flex:1 1 220px;min-height:62px;border:4px solid var(--ink);border-radius:3px;background:var(--lime);box-shadow:5px 4px 0 var(--ink);font-size:28px">Zamów z dostawą · <span data-v="total">329,00 zł</span></button>
+        </div>
+        <div id="added" role="status" hidden style="background:var(--lime);border:3px solid var(--ink);border-radius:3px;padding:12px 14px;font-size:15px;font-weight:600"></div>
+        <p style="margin:0;font-size:14px">Wolisz pogadać? <a href="tel:513156094" style="font-weight:700">513 156 094</a>, pomożemy dobrać kolor i ilość.</p>
+      </div>
+      <aside class="note"><span class="n">8</span><div><b class="t">Jeden główny przycisk z kwotą</b><p><span class="k">Co:</span> limonkowy przycisk „Zamów z dostawą” pokazuje kwotę za wybraną ilość. Po kliknięciu klient dostaje potwierdzenie, a w nagłówku rośnie licznik zapytania. Telefon zostaje jako druga, spokojniejsza opcja.</p><p><span class="k">Po co:</span> jedna wyraźna akcja zamiast kilku równorzędnych. Kwota na przycisku usuwa niepewność „ile to wyjdzie”. Jeśli nie chcecie pełnego koszyka, przycisk może po prostu wysyłać zapytanie do doradcy, a układ się nie zmienia.</p></div></aside>
+
+      <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:14px;line-height:1.45">
+        <li style="display:flex;gap:12px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#040A17" stroke-width="2" aria-hidden="true" style="flex:0 0 24px"><path d="M2 6h12v10H2zM14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>Dowieziemy na budowę jutro</b> w Białymstoku, Choroszczy i powiecie. <span id="delivery">Od 2 wiader dowóz gratis.</span></span></li>
+        <li style="display:flex;gap:12px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#040A17" stroke-width="2" aria-hidden="true" style="flex:0 0 24px"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><span><b>Odbiór w sklepie</b> do 2 godzin po zabarwieniu.</span></li>
+        <li style="display:flex;gap:12px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#040A17" stroke-width="2" aria-hidden="true" style="flex:0 0 24px"><path d="M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Całe zamówienie z jednej partii.</b> Zapisujemy jej numer, więc dokupione wiadro będzie w tym samym odcieniu.</span></li>
+      </ul>
+      <aside class="note"><span class="n">9</span><div><b class="t">Argumenty, których nie ma sklep internetowy</b><p><span class="k">Co:</span> trzy krótkie obietnice: dowóz na budowę, szybki odbiór po barwieniu i towar z jednej partii produkcyjnej.</p><p><span class="k">Po co:</span> producent sam pisze, że na sąsiednich ścianach trzeba używać tej samej partii, bo inaczej widać różnicę w odcieniu. Zapisywanie numeru partii to prosta usługa, która rozwiązuje prawdziwy problem ekip i daje powód, żeby kupić u Was, a nie najtaniej w sieci.</p></div></aside>
+
+      <div style="display:flex;gap:14px;align-items:center;border:3px solid var(--ink);border-radius:3px;padding:12px 14px">
+        <div style="width:60px;height:60px;flex:0 0 60px;border:3px solid var(--ink);border-radius:50%;overflow:hidden;background:var(--cyan)"><img src="assets/doradca.png" alt="" style="width:130%;max-width:none;margin:-2px 0 0 -14%;display:block"></div>
+        <div style="flex:1;min-width:0;font-size:14px;line-height:1.45"><b>Nie wiesz, co wybrać?</b> Wyślij zdjęcie ściany. Marek, nasz doradca od elewacji, odpisze w 15 minut.</div>
+        <a href="#" class="btn" style="flex:0 0 auto;text-decoration:none;border:3px solid var(--ink);border-radius:3px;padding:8px 12px;background:#fff;font-size:13px;font-weight:700;box-shadow:3px 2px 0 var(--ink)">Wyślij zdjęcie</a>
+      </div>
+      <aside class="note"><span class="n">10</span><div><b class="t">Doradca z twarzą</b><p><span class="k">Co:</span> mała karta z doradcą i przyciskiem „Wyślij zdjęcie” (np. WhatsApp albo Messenger).</p><p><span class="k">Po co:</span> rodzinny sklep z doradcami to Wasza największa przewaga nad marketami. Zdjęcie ściany to łatwiejszy pierwszy krok niż telefon, a doradca dostaje gotowy kontekst. Warto wstawić tu zdjęcie prawdziwej osoby z zespołu.</p></div></aside>
+    </div>
+  </section>
+</main>
+
+<!-- BENEFITS -->
+<section class="on-dark" style="background:var(--ink);color:#fff;margin-top:80px">
+  <div class="wrap" style="padding-top:44px;padding-bottom:44px">
+    <aside class="note"><span class="n">11</span><div><b class="t">Parametry przetłumaczone na korzyści</b><p><span class="k">Co:</span> zamiast „hydrofobowy, paroprzepuszczalny, NRO” są cztery krótkie hasła po ludzku, a liczby zostają pod spodem dla fachowców.</p><p><span class="k">Po co:</span> klient prywatny rozumie „deszcz go domywa”, a wykonawca i tak sprawdzi współczynniki. Jedna sekcja obsługuje obie grupy.</p></div></aside>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:32px">
+      <div><div class="d" style="font-size:32px;color:var(--lime)">Deszcz go domywa</div><p style="margin:8px 0 0;font-size:14px;line-height:1.55;opacity:.85">Formuła CCC: nanotechnologia, fotokataliza i hydrofobowość kapilarna.</p></div>
+      <div><div class="d" style="font-size:32px;color:var(--lime)">Woda spływa, para ucieka</div><p style="margin:8px 0 0;font-size:14px;line-height:1.55;opacity:.85">Nasiąkliwość w &lt; 0,1 kg/(m²·h⁰·⁵), a ściana dalej oddycha (klasa V2).</p></div>
+      <div><div class="d" style="font-size:32px;color:var(--lime)">Glony mają pod górkę</div><p style="margin:8px 0 0;font-size:14px;line-height:1.55;opacity:.85">Wzmocniona ochrona przed algami i grzybami.</p></div>
+      <div><div class="d" style="font-size:32px;color:var(--lime)">Nie roznosi ognia</div><p style="margin:8px 0 0;font-size:14px;line-height:1.55;opacity:.85">NRO w systemie Capatect EPS, A2-s1,d0 na wełnie Capatect MW.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEM -->
+<section class="wrap" style="padding-top:88px">
+  <aside class="note"><span class="n">12</span><div><b class="t">Sprzedaż całego systemu, a nie jednego produktu</b><p><span class="k">Co:</span> trzy kroki elewacji (siatka, grunt, tynk) z tynkiem w wariancie wybranym wyżej i propozycją wyceny kompletu z rabatem.</p><p><span class="k">Po co:</span> kto kupuje tynk, potrzebuje też siatki i gruntu. Jeśli nie podsuniemy mu ich tutaj, dokupi je gdzie indziej. To najprostszy sposób na wyższą wartość zamówienia, a klientowi oszczędza szukania.</p></div></aside>
+  <div style="display:flex;flex-wrap:wrap;gap:12px 40px;align-items:flex-end;justify-content:space-between">
+    <h2 class="d" style="margin:0;font-size:60px">Weź od razu cały system</h2>
+    <p style="margin:0;max-width:460px;font-size:16px;line-height:1.5">Tynk to ostatnia warstwa. Pod spód potrzebujesz jeszcze siatki i gruntu. Policzymy wszystko pod Twój dom i przywieziemy jednym kursem.</p>
+  </div>
+  <div style="margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px">
+    <a href="#" class="card" style="text-decoration:none;border:3px solid var(--ink);border-radius:3px;padding:16px;display:flex;flex-direction:column;gap:8px;background:#fff">
+      <span style="font-size:12px;font-weight:700;letter-spacing:.06em">KROK 1 · ZBROJENIE</span>
+      <img src="assets/siatka.png" alt="" style="height:120px;object-fit:contain">
+      <b>Siatka Capatect 650</b><span style="font-size:14px">od 189,00 zł / rolka 55 m²</span>
+    </a>
+    <a href="#" class="card" style="text-decoration:none;border:3px solid var(--ink);border-radius:3px;padding:16px;display:flex;flex-direction:column;gap:8px;background:#fff">
+      <span style="font-size:12px;font-weight:700;letter-spacing:.06em">KROK 2 · GRUNT</span>
+      <div style="height:120px;display:flex;align-items:center;justify-content:center;background:var(--bg);border:2px dashed var(--ink);border-radius:3px;font-size:13px;font-weight:600">[zdjęcie Putzgrund 610]</div>
+      <b>Caparol Putzgrund 610</b><span style="font-size:14px">od 249,00 zł / 25 kg</span>
+    </a>
+    <div style="border:3px solid var(--ink);border-radius:3px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--bg)">
+      <span style="font-size:12px;font-weight:700;letter-spacing:.06em">KROK 3 · TYNK (TWÓJ WYBÓR)</span>
+      <img src="assets/amphisilan.png" alt="" style="height:120px;object-fit:contain">
+      <b>AmphiSilan <span data-v="code">K15</span>, <span data-v="color">Biały</span></b><span style="font-size:14px"><span data-v="price">329,00 zł</span> / 25 kg</span>
+    </div>
+    <div style="background:var(--lime);border:4px solid var(--ink);border-radius:3px;box-shadow:8px 6.4px 0 var(--ink);padding:20px;display:flex;flex-direction:column;gap:12px">
+      <div class="d" style="font-size:34px">Komplet na <span data-v="area">120</span> m²</div>
+      <p style="margin:0;font-size:15px;line-height:1.5">Za cały system <b>8% taniej</b> i jeden dowóz.</p>
+      <a href="#" class="btn d" style="margin-top:auto;text-decoration:none;text-align:center;border:4px solid var(--ink);border-radius:3px;background:#fff;padding:12px;font-size:24px;box-shadow:5px 4px 0 var(--ink)">Wyceń komplet</a>
+    </div>
+  </div>
+</section>
+
+<!-- OPIS -->
+<section id="opis" class="wrap" style="padding-top:96px">
+  <aside class="note"><span class="n">13</span><div><b class="t">Opis, dane i instrukcja otwarte, w trzech sekcjach</b><p><span class="k">Co:</span> obecna strona ma jeden długi blok tekstu (około 7 minut czytania). Rozbiliśmy go na krótki opis, tabelę danych technicznych i instrukcję w czterech krokach z warunkami pracy jako etykietami. Karty PDF są pod opisem.</p><p><span class="k">Po co:</span> klient prywatny czyta opis, wykonawca skacze do danych, a ekipa na budowie do instrukcji. Każdy znajdzie swoje w kilka sekund. Otwarta, uporządkowana treść lepiej pozycjonuje się w Google.</p></div></aside>
+  <div style="display:flex;flex-wrap:wrap;gap:40px">
+    <div style="flex:1 1 440px">
+      <h2 class="d" style="margin:0 0 18px;font-size:52px">Opis</h2>
+      <p style="margin:0 0 14px;font-size:16px;line-height:1.7">AmphiSilan to cienkowarstwowy tynk dekoracyjny na żywicy silikonowej. Otwierasz wiadro, mieszasz i nakładasz. Jest matowy, ma konsystencję pasty i występuje w bieli do barwienia w systemach CaparolColor i 3D.</p>
+      <p style="margin:0;font-size:16px;line-height:1.7">Kładzie się go jako ostatnią warstwę w dociepleniach Capatect na styropianie i wełnie, przy odnawianiu starych tynków i na surowym betonie. Wytrzymuje deszcz, szorowanie i uderzenia, słabo pachnie, a narzędzia myjesz zwykłą wodą.</p>
+    </div>
+    <div style="flex:1 1 320px;display:flex;flex-direction:column;gap:12px">
+      <div style="border-left:6px solid var(--lime);background:var(--bg);padding:14px 18px"><b style="font-size:15px">Pasuje na</b><div style="font-size:14px;line-height:1.6;margin-top:4px">styropian i wełnę (Capatect EPS, MW), tynki P II i P III, beton, nośne farby dyspersyjne i krzemianowe</div></div>
+      <div style="border-left:6px solid var(--ink);background:var(--bg);padding:14px 18px"><b style="font-size:15px">Nie nakładaj na</b><div style="font-size:14px;line-height:1.6;margin-top:4px">ściany z wykwitami soli, plastik i drewno</div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px">
+        <a href="#" style="font-size:13px;font-weight:700;border:2px solid var(--ink);border-radius:3px;padding:6px 10px;text-decoration:none">PDF · Karta techniczna</a>
+        <a href="#" style="font-size:13px;font-weight:700;border:2px solid var(--ink);border-radius:3px;padding:6px 10px;text-decoration:none">PDF · Deklaracja właściwości</a>
+        <a href="#" style="font-size:13px;font-weight:700;border:2px solid var(--ink);border-radius:3px;padding:6px 10px;text-decoration:none">PDF · Karta charakterystyki</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DANE -->
+<section id="dane" class="wrap" style="padding-top:72px">
+  <h2 class="d" style="margin:0 0 18px;font-size:52px">Dane techniczne</h2>
+  <div id="specs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 48px;font-size:15px"></div>
+</section>
+
+<!-- NAKŁADANIE -->
+<section id="nakladanie" class="wrap" style="padding-top:72px">
+  <div style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-end;justify-content:space-between">
+    <h2 class="d" style="margin:0;font-size:52px">Jak nakładać</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <span class="chip">+5 do +30°C przez 48 h</span><span class="chip">bez słońca, wiatru i mgły</span><span class="chip">sucho po 24 h</span><span class="chip">malowanie po 2–3 dniach</span>
+    </div>
+  </div>
+  <ol style="list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px">
+    <li style="border-top:4px solid var(--ink);padding-top:14px"><div class="d" style="font-size:48px;color:var(--cyan)">01</div><div class="d" style="font-size:24px;margin:6px 0">Przygotuj ścianę</div><div style="font-size:14px;line-height:1.6">Ma być równa, czysta, sucha i nośna. Glony i mech zmyj wodą pod ciśnieniem, potem zdezynfekuj Capatoxem.</div></li>
+    <li style="border-top:4px solid var(--ink);padding-top:14px"><div class="d" style="font-size:48px;color:var(--cyan)">02</div><div class="d" style="font-size:24px;margin:6px 0">Zagruntuj</div><div style="font-size:14px;line-height:1.6">Putzgrund 610 albo OptiSilan Tiefgrund, zależnie od podłoża. Na spękane ściany jest system Cap-elast.</div></li>
+    <li style="border-top:4px solid var(--ink);padding-top:14px"><div class="d" style="font-size:48px;color:var(--cyan)">03</div><div class="d" style="font-size:24px;margin:6px 0">Wymieszaj</div><div style="font-size:14px;line-height:1.6">Wolnoobrotowym mieszadłem. Do nakładania ręcznego dolej do 1% wody, do natrysku do 2%.</div></li>
+    <li style="border-top:4px solid var(--ink);padding-top:14px"><div class="d" style="font-size:48px;color:var(--cyan)">04</div><div class="d" style="font-size:24px;margin:6px 0">Nałóż i zatrzyj</div><div style="font-size:14px;line-height:1.6">Pacą nierdzewną albo natryskiem 0,3–0,4 MPa. Baranek zacieraj od razu pacą plastikową. Na sąsiednich ścianach trzymaj się jednego narzędzia i jednej partii.</div></li>
+  </ol>
+</section>
+
+<!-- POGOTOWIE -->
+<section class="wrap" style="padding-top:96px">
+  <aside class="note"><span class="n">14</span><div><b class="t">Pogotowie budowlane tam, gdzie ma sens</b><p><span class="k">Co:</span> baner Pogotowia w kolorach marki, ale z hasłem dopasowanym do tego produktu: zabrakło tynku w trakcie roboty.</p><p><span class="k">Po co:</span> Pogotowie to Wasz wyróżnik, a przy tynku problem „zabrakło wiadra” zdarza się naprawdę często. W połączeniu z tą samą partią odcienia to bardzo konkretny powód, żeby ekipa zapisała sobie numer.</p></div></aside>
+  <div class="pc" style="border:4px solid var(--ink);border-radius:3px;box-shadow:8px 6.4px 0 var(--ink);display:flex;flex-wrap:wrap;align-items:flex-end;overflow:hidden">
+    <div style="flex:1 1 440px;padding:44px;display:flex;flex-direction:column;gap:14px;align-self:center">
+      <h2 class="d" style="margin:0;font-size:64px;color:#fff;text-shadow:4px 4px 0 #040A1A">Zabrakło wiadra<br>na rusztowaniu?</h2>
+      <p style="margin:0;font-size:17px;line-height:1.5;max-width:440px">Pogotowie budowlane przywiezie brakujący tynk z tej samej partii i w tym samym kolorze. Ekipa nie stoi, a na ścianie nie widać łączeń.</p>
+      <a href="tel:857404870" class="btn d" style="align-self:flex-start;text-decoration:none;border:4px solid var(--ink);border-radius:3px;background:var(--lime);padding:12px 20px;font-size:26px;box-shadow:5px 4px 0 var(--ink)">Dzwonię: 085 740 48 70</a>
+    </div>
+    <img src="assets/kurier.png" alt="Kurier Kolor System z kartonami" style="flex:0 1 440px;max-width:100%;display:block;margin:16px 0 0 auto">
+  </div>
+</section>
+
+<!-- OPINIE -->
+<section id="opinie" class="wrap" style="padding-top:96px">
+  <aside class="note"><span class="n">15</span><div><b class="t">Opinie z podziałem na wykonawców i klientów prywatnych</b><p><span class="k">Co:</span> średnia ocena, rozkład gwiazdek i trzy opinie z etykietą „Wykonawca” albo „Zweryfikowany zakup”. Opinie na makiecie są przykładowe.</p><p><span class="k">Po co:</span> ludzie ufają innym kupującym bardziej niż opisowi producenta. Do wdrożenia wystarczy prosty mail lub SMS kilka dni po dostawie z prośbą o ocenę. Oceny trafiają też do wyników Google jako gwiazdki.</p></div></aside>
+  <h2 class="d" style="margin:0 0 24px;font-size:52px">Opinie ekip i inwestorów</h2>
+  <div style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
+    <div style="flex:0 1 260px">
+      <div style="display:flex;align-items:baseline;gap:10px"><span class="d" style="font-size:96px">4,9</span><span style="font-size:14px">/ 5<br>142 opinie</span></div>
+      <div id="bars"></div>
+    </div>
+    <div style="flex:1 1 560px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px">
+      <article style="border:3px solid var(--ink);border-radius:3px;padding:20px;display:flex;flex-direction:column;gap:10px">
+        <span class="tag" style="align-self:flex-start;background:var(--lime)">Wykonawca</span>
+        <div class="d" style="font-size:26px">Kładziemy go od 6 lat</div>
+        <p style="margin:0;font-size:14px;line-height:1.6">Dobrze się zaciera i nawet w lipcu nie łapie za szybko. Klienci wracają po 4 latach, a ściana dalej czysta. Dowóz do Wasilkowa zawsze na siódmą.</p>
+        <div style="font-size:13px;margin-top:auto"><b>Krzysztof</b>, ekipa elewacyjna, Wasilków</div>
+      </article>
+      <article style="border:3px solid var(--ink);border-radius:3px;padding:20px;display:flex;flex-direction:column;gap:10px">
+        <span class="tag" style="align-self:flex-start;background:var(--cyan)">Zweryfikowany zakup</span>
+        <div class="d" style="font-size:26px">Doradca odradził grafit</div>
+        <p style="margin:0;font-size:14px;line-height:1.6">Chcieliśmy grafit na styropian. Pan Marek wytłumaczył, czemu to zły pomysł, i dobrał jaśniejszy odcień. Wygląda świetnie.</p>
+        <div style="font-size:13px;margin-top:auto"><b>Anna i Paweł</b>, Choroszcz</div>
+      </article>
+      <article style="border:3px solid var(--ink);border-radius:3px;padding:20px;display:flex;flex-direction:column;gap:10px">
+        <span class="tag" style="align-self:flex-start;background:var(--cyan)">Zweryfikowany zakup</span>
+        <div class="d" style="font-size:26px">Kalkulator trafił</div>
+        <p style="margin:0;font-size:14px;line-height:1.6">Na 120 m² wyszło 15 wiader i zostało mi pół jednego. Zabarwili na miejscu, odebrałem po godzinie.</p>
+        <div style="font-size:13px;margin-top:auto"><b>Grzegorz</b>, Łapy</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="wrap" style="padding-top:96px">
+  <aside class="note"><span class="n">16</span><div><b class="t">FAQ z pytań, które padają przez telefon</b><p><span class="k">Co:</span> pięć rozwijanych odpowiedzi na najczęstsze pytania: ilość, ciemne kolory, schnięcie, różnica względem akrylu, samodzielne barwienie.</p><p><span class="k">Po co:</span> każda odpowiedź na stronie to jeden telefon mniej do doradcy. Pytania warto co jakiś czas uzupełniać o to, o co klienci faktycznie pytają w sklepie. Google lubi takie sekcje i potrafi je pokazać bezpośrednio w wynikach.</p></div></aside>
+  <div style="display:flex;flex-wrap:wrap;gap:32px">
+    <div style="flex:1 1 280px">
+      <h2 class="d" style="margin:0;font-size:52px">Pytacie,<br>odpowiadamy</h2>
+      <p style="margin:14px 0 0;font-size:15px;line-height:1.5">Nie ma Twojego pytania? Zadzwoń pod <a href="tel:513156094" style="font-weight:700">513 156 094</a>. Odbiera człowiek.</p>
+    </div>
+    <div style="flex:2 1 560px;border-top:3px solid var(--ink)">
+      <details open><summary>Ile wiader wziąć na dom 120 m²?<span class="pm" aria-hidden="true"></span></summary><p>Przy K15 zużycie to do 2,8 kg/m². Z 5% zapasu wychodzi ok. 353 kg, czyli 15 wiader. Kalkulator przy cenie przeliczy to dla każdego wariantu.</p></details>
+      <details><summary>Mogę dać ciemny kolor na styropian?<span class="pm" aria-hidden="true"></span></summary><p>Caparol nie zaleca na docieplenia odcieni z HBW poniżej 20. Na ciemną elewację są systemy Capatect CARBON i LONGLIFE albo farba CoolProtekt. Dobierzemy Ci właściwy.</p></details>
+      <details><summary>Jak długo schnie?<span class="pm" aria-hidden="true"></span></summary><p>Powierzchnia jest sucha po 24 godzinach, malować można po 2–3 dniach przy +20°C i 65% wilgotności. W chłodzie i wilgoci trwa to dłużej.</p></details>
+      <details><summary>Czym się różni od tynku akrylowego?<span class="pm" aria-hidden="true"></span></summary><p>Silikon lepiej przepuszcza parę i mocniej odpycha wodę, więc brud łatwiej spływa z deszczem. Akryl jest tańszy.</p></details>
+      <details><summary>Mogę sam go zabarwić?<span class="pm" aria-hidden="true"></span></summary><p>Najwyżej 2% barwnika CaparolColor lub Amphibolin, inaczej masa zrobi się za rzadka. Prościej zabarwić go u nas w mieszalni.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED -->
+<section class="wrap" style="padding-top:96px;padding-bottom:96px">
+  <aside class="note"><span class="n">17</span><div><b class="t">Kupowane razem: tylko to, co faktycznie pasuje</b><p><span class="k">Co:</span> trzy produkty zamiast przypadkowej listy: siatka do systemu, farba na wnętrza po zakończeniu elewacji i drugi wariant tego samego tynku.</p><p><span class="k">Po co:</span> ostatnia szansa, żeby klient dorzucił coś do zamówienia albo przełączył się na wariant, który bardziej mu pasuje. Żółte metki z ceną są spójne z resztą strony.</p></div></aside>
+  <h2 class="d" style="margin:0 0 24px;font-size:52px">Kupowane razem</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px">
+    <a href="#" class="card" style="text-decoration:none;border:3px solid var(--ink);border-radius:3px;overflow:hidden;display:flex;flex-direction:column;background:#fff">
+      <div style="height:190px;background:var(--bg);display:flex;align-items:center;justify-content:center"><img src="assets/siatka.png" alt="" style="max-height:150px;max-width:85%"></div>
+      <div style="padding:16px;display:flex;justify-content:space-between;gap:12px;align-items:center"><b style="font-size:15px">Siatka Capatect 650</b><span class="d" style="background:var(--yellow);border:2px solid var(--ink);border-radius:99px;padding:3px 12px;font-size:22px;white-space:nowrap">189 zł</span></div>
+    </a>
+    <a href="#" class="card" style="text-decoration:none;border:3px solid var(--ink);border-radius:3px;overflow:hidden;display:flex;flex-direction:column;background:#fff">
+      <div style="height:190px;background:var(--bg);display:flex;align-items:center;justify-content:center"><img src="assets/samtex.png" alt="" style="max-height:150px;max-width:85%"></div>
+      <div style="padding:16px;display:flex;justify-content:space-between;gap:12px;align-items:center"><b style="font-size:15px">Caparol Samtex 7, do wnętrz</b><span class="d" style="background:var(--yellow);border:2px solid var(--ink);border-radius:99px;padding:3px 12px;font-size:22px;white-space:nowrap">219 zł</span></div>
+    </a>
+    <a href="#" class="card" style="text-decoration:none;border:3px solid var(--ink);border-radius:3px;overflow:hidden;display:flex;flex-direction:column;background:#fff">
+      <div style="height:190px;background:var(--bg);display:flex;align-items:center;justify-content:center"><img src="assets/amphisilan.png" alt="" style="max-height:150px;max-width:85%"></div>
+      <div style="padding:16px;display:flex;justify-content:space-between;gap:12px;align-items:center"><b style="font-size:15px">AmphiSilan R20, kornik</b><span class="d" style="background:var(--yellow);border:2px solid var(--ink);border-radius:99px;padding:3px 12px;font-size:22px;white-space:nowrap">335 zł</span></div>
+    </a>
+  </div>
+</section>
+
+<!-- WDROŻENIE -->
+<section class="intro on-dark">
+  <div class="wrap" style="padding-top:48px;padding-bottom:48px;display:flex;flex-wrap:wrap;gap:24px 48px">
+    <div style="flex:1 1 380px">
+      <h2 class="d" style="margin:0 0 12px;font-size:48px">Co trzeba, żeby to wdrożyć</h2>
+      <p style="margin:0;font-size:15px;line-height:1.6;opacity:.85">Strona stoi na WordPressie z WooCommerce, więc większość elementów to konfiguracja i szablon, a nie budowa od zera.</p>
+    </div>
+    <ul style="flex:1 1 480px;margin:0;padding-left:20px;font-size:14px;line-height:1.55">
+      <li><b>Ceny i warianty w WooCommerce</b> (faktura, ziarno, kolor), żeby konfigurator brał dane ze sklepu.</li>
+      <li><b>Decyzja: koszyk czy zapytanie.</b> Przycisk może prowadzić do zamówienia albo wysyłać zapytanie do doradcy.</li>
+      <li><b>Zasady dowozu i barwienia:</b> od ilu wiader gratis, w jakim czasie, na jakim obszarze.</li>
+      <li><b>Zdjęcia:</b> packshot Putzgrund 610, realizacje elewacji klientów i prawdziwe zdjęcie doradcy.</li>
+      <li><b>Opinie:</b> prosty mail lub SMS po dostawie z prośbą o ocenę.</li>
+      <li><b>Pliki PDF</b> karty technicznej i deklaracji podpięte pod linki.</li>
+      <li><b>Dane strukturalne</b> (cena, ocena, dostępność) są już w kodzie tej makiety do przeniesienia.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:var(--ink);color:#fff;border-top:1px solid #1d2435">
+  <div class="wrap" style="padding-top:48px;padding-bottom:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;font-size:14px;line-height:1.75">
+    <div><img src="assets/logo.png" alt="Kolor System" style="height:64px;background:#fff;border-radius:3px;padding:6px"><p style="margin:12px 0 0;opacity:.8">Rodzinny sklep i hurtownia materiałów budowlanych z Białegostoku. Od 2006 roku.</p></div>
+    <div><div class="d" style="font-size:22px;color:var(--lime);margin-bottom:6px">Oferta</div>Farby · Tynki · Styropian · Wełna<br>Sztukateria · Chemia budowlana · Narzędzia</div>
+    <div><div class="d" style="font-size:22px;color:var(--lime);margin-bottom:6px">Kontakt</div>Oferta: 513 156 094<br>Pogotowie: 085 740 48 70<br>Pn–Pt 7–16, Sob 8–13</div>
+    <div><div class="d" style="font-size:22px;color:var(--lime);margin-bottom:6px">Na skróty</div><a href="#" style="color:#fff">Strefa wykonawcy</a><br><a href="#" style="color:#fff">Kalkulator materiałów</a><br><a href="#" style="color:#fff">Polityka prywatności</a></div>
+  </div>
+  <div class="wrap" style="padding-bottom:24px;font-size:12px;opacity:.55">© 2026 KOLORSYSTEM. Koncept karty produktu przygotował Tomasz Wasilewski: ceny, opinie i część usług są poglądowe.</div>
+</footer>
+
+<button type="button" class="toggle" id="toggleNotes" aria-pressed="true">Ukryj opisy zmian</button>
+
+<script>
+(function () {
+  var V = {
+    K15: { t: 'K', g: '1,5', max: 2.8, price: 329, use: 'najczęstszy wybór na dom jednorodzinny. Drobna, równa faktura.' },
+    K20: { t: 'K', g: '2,0', max: 3.3, price: 339, use: 'wyraźniejsza faktura, lepiej kryje drobne nierówności.' },
+    K30: { t: 'K', g: '3,0', max: 4.4, price: 365, use: 'gruba, rustykalna faktura na duże ściany.' },
+    R20: { t: 'R', g: '2,0', max: 2.8, price: 335, use: 'klasyczne bruzdy, mniej widać na nich kurz.' },
+    R30: { t: 'R', g: '3,0', max: 3.7, price: 355, use: 'głębokie bruzdy i mocny charakter elewacji.' }
+  };
+  var COLORS = [
+    { n: 'Biały', hex: '#F6F5F0', hbw: 91 }, { n: 'Kość słoniowa', hex: '#EDE3CF', hbw: 78 }, { n: 'Piaskowy', hex: '#D9C3A0', hbw: 58 },
+    { n: 'Szałwia', hex: '#A9B59A', hbw: 42 }, { n: 'Grafit jasny', hex: '#8A8D90', hbw: 24 }, { n: 'Antracyt', hex: '#3B3F44', hbw: 9 }
+  ];
+  var SPECS = [
+    ['Spoiwo', 'żywica silikonowa'], ['Opakowanie', 'wiadro 25 kg'], ['Kolor', 'biały, do barwienia'], ['Połysk', 'mat'],
+    ['Konsystencja', 'pasta'], ['Opór dyfuzyjny SdH₂O', '0,12–0,3 m, klasa V2'], ['Nasiąkliwość w', '< 0,1 kg/(m²·h⁰·⁵)'],
+    ['Klasa ogniowa', 'NRO (EPS), A2-s1,d0 (MW)'], ['Temperatura pracy', '+5 do +30°C'], ['Zużycie', '2,5–4,4 kg/m² wg ziarna'],
+    ['Przechowywanie', 'chłodno, powyżej 0°C'], ['Certyfikacja', 'LEED, BREEAM']
+  ];
+  var BARS = [[5, 124], [4, 13], [3, 3], [2, 1], [1, 1]];
+  var s = { v: 'K15', c: 0, area: 120, qty: 1, view: 'img', cart: 0 };
+  var $ = function (q) { return document.querySelector(q); };
+  var $$ = function (q) { return Array.prototype.slice.call(document.querySelectorAll(q)); };
+  var fmt = function (n) { return n.toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' zł'; };
+  var esc = function (t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; };
+
+  // static lists
+  $('#specs').innerHTML = SPECS.map(function (r) {
+    return '<div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:2px solid #E1E1E1"><span style="color:#4a505c">' + esc(r[0]) + '</span><b style="text-align:right">' + esc(r[1]) + '</b></div>';
+  }).join('');
+  $('#bars').innerHTML = BARS.map(function (b) {
+    var w = Math.round(b[1] / 142 * 100);
+    return '<div style="display:flex;gap:10px;align-items:center;font-size:13px;margin:7px 0"><span style="width:10px">' + b[0] + '</span><span style="flex:1;height:8px;background:#E1E1E1;border-radius:99px;overflow:hidden"><span style="display:block;height:100%;width:' + w + '%;background:#040A17"></span></span><span style="width:28px;text-align:right">' + b[1] + '</span></div>';
+  }).join('');
+  $('#colors').innerHTML = COLORS.map(function (c, i) {
+    return '<button type="button" class="sw" data-color="' + i + '" aria-label="' + c.n + '" title="' + c.n + '" style="background:' + c.hex + '"></button>';
+  }).join('');
+
+  function set(key, val) { $$('[data-v="' + key + '"]').forEach(function (el) { el.textContent = val; }); }
+
+  function render() {
+    var v = V[s.v], col = COLORS[s.c];
+    var kg = Math.round(s.area * v.max * 1.05), need = Math.max(1, Math.ceil(kg / 25));
+    s.need = need;
+    set('code', s.v); set('color', col.n); set('price', fmt(v.price)); set('perkg', (v.price / 25).toFixed(2).replace('.', ','));
+    set('need', need); set('kg', kg); set('qty', s.qty); set('total', fmt(v.price * s.qty)); set('area', s.area);
+    $('#use').textContent = v.use;
+    $('#cart').textContent = s.cart;
+    $('#delivery').textContent = s.qty >= 2 ? 'Przy tej ilości dowóz gratis.' : 'Od 2 wiader dowóz gratis.';
+    // textures
+    $$('[data-tex]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.tex === v.t); });
+    // grains
+    $('#grains').innerHTML = Object.keys(V).filter(function (k) { return V[k].t === v.t; }).map(function (k) {
+      return '<button type="button" class="opt" data-grain="' + k + '" aria-pressed="' + (k === s.v) + '" style="min-height:46px;min-width:92px;padding:6px 14px;font-weight:700;font-size:15px">' + V[k].g + ' mm</button>';
+    }).join('');
+    // colors
+    $$('[data-color]').forEach(function (b) { b.setAttribute('aria-pressed', +b.dataset.color === s.c); });
+    $('#dark').hidden = col.hbw >= 20; $('#hbw').textContent = col.hbw;
+    // gallery
+    $$('[data-view]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.view === s.view); if (b.dataset.view !== 'img') b.style.backgroundColor = col.hex; });
+    var tex = $('#galTex'), isTex = s.view !== 'img';
+    $('#galImg').hidden = isTex; tex.hidden = !isTex;
+    if (isTex) { tex.className = s.view === 'K' ? 'tex-k' : 'tex-r'; tex.style.backgroundColor = col.hex; }
+    $('#caption').textContent = isTex ? (s.view === 'K' ? 'Baranek' : 'Kornik') + ', kolor ' + col.n + ' (podgląd)' : 'Wiadro 25 kg · ' + s.v + ' · ' + col.n;
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('button'); if (!t) return;
+    if (t.dataset.tex) { s.v = Object.keys(V).filter(function (k) { return V[k].t === t.dataset.tex; })[0]; s.view = t.dataset.tex; }
+    else if (t.dataset.grain) { s.v = t.dataset.grain; }
+    else if (t.dataset.color) { s.c = +t.dataset.color; if (s.view === 'img') s.view = V[s.v].t; }
+    else if (t.dataset.view) { s.view = t.dataset.view; }
+    else if (t.id === 'inc') { s.qty++; $('#added').hidden = true; }
+    else if (t.id === 'dec') { s.qty = Math.max(1, s.qty - 1); $('#added').hidden = true; }
+    else if (t.id === 'applyNeed') { s.qty = s.need; $('#added').hidden = true; }
+    else if (t.hasAttribute('data-add')) {
+      s.cart += s.qty; var a = $('#added'); a.hidden = false;
+      a.textContent = 'Jest w zapytaniu: ' + s.qty + ' × ' + s.v + ', ' + COLORS[s.c].n + '. Oddzwonimy w 15 minut i umówimy dowóz.';
+    }
+    else if (t.id === 'toggleNotes') {
+      var off = document.body.classList.toggle('no-notes');
+      t.textContent = off ? 'Pokaż opisy zmian' : 'Ukryj opisy zmian'; t.setAttribute('aria-pressed', !off); return;
+    }
+    else return;
+    render();
+  });
+  $('#area').addEventListener('input', function (e) { s.area = Math.max(0, Math.min(5000, parseFloat(e.target.value) || 0)); render(); });
+  render();
+})();
+</script>
+</body>
+</html>
